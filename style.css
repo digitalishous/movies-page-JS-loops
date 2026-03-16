@@ -1,0 +1,98 @@
+html{
+    font-size: 100%;
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+body{
+    font-family: "Coming Soon", cursive;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+    min-height: 100vh;
+    color: black;
+    /*background-image: url("https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.hdqwalls.com%2Fwallpapers%2Fzootopia-2-movie-5k-6w.jpg&f=1&nofb=1&ipt=47e89b004b5d1f449d8aa1e1052329013245671569a3f43ab606dfd41de5e37d");*/
+    background-image: url("https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages8.alphacoders.com%2F139%2Fthumb-1920-1397024.jpg&f=1&nofb=1&ipt=59442a1c5add4da07b757b56cc26f552c39cbfe3515c3e82515c3b6f34a6f7a4");
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+
+header{
+    width: 100%;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    background: #2C3A5F;
+    color: white;
+    letter-spacing: 0.3rem;
+    font-size: clamp(0.8rem, 3vw, 1rem);
+    z-index: 999;
+}
+
+.categories{
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2.5rem;
+    z-index: 999;
+    position: fixed;
+    max-width: 100%;
+    flex-wrap: wrap;
+    top: 20vh;
+    left: 0;
+    right: 0;
+}
+
+@media (max-width: 1200px) {
+    .categories{
+        margin-top: 15vh;
+    }
+}
+
+select{
+    padding: 1rem;
+    text-align: center;
+    border-radius: 15px;
+    border: 2px solid cornflowerblue;
+    cursor: pointer;
+    z-index: 999;
+    font-family: "Coming Soon", cursive;
+    font-size: clamp(0.9rem, 1.8vw, 1.1rem);
+    width: clamp(250px, 20vw, 300px);
+}
+
+select:hover{
+    transform: scale(1.05);
+    transition: 0.4s ease;
+}
+
+option{
+    text-align: left;
+}
+
+#all-movies, #PG-13{
+    background-color: #5A93E4;
+    border: 2px solid #EE9991;
+}
+
+#all-movies:hover, #PG-13:hover{
+    box-shadow: 10px 10px 20px rgba(238, 153, 145, 0.7);
+    transition: 0.2s ease;
+}
+
+#PG, #R-rated{
+    background-color: #EE9991;
+
+}
+
+#PG:hover, #R-rated:hover{
+    box-shadow: 10px 10px 20px rgba(90, 147, 228, 0.7);
+    transition: 0.2s ease;
+}
